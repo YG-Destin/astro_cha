@@ -85,9 +85,18 @@ body{
      JS MODULES
 ============================================================ -->
 <script type="module">
+<script type="module">
+import "./astronomy_core.mjs";
+import "./ascmc.mjs";
+import "./planetPositions.mjs";
+import "./computePositions.mjs";
+import "./drawChart.mjs";
+import "./layers.mjs";
+import "./rotation_engine.mjs";
+
 import { initUI } from "./ui_engine.mjs";
 
-initUI();     // 초기 실행
+initUI();
 </script>
 
 </body>
